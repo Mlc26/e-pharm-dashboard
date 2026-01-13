@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Pharm Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <div class="header-integration">
+           <div class="search-wrapper">
+             <div class="logo-epharm">
+                <span>e-pharm</span>
+        </div>
+        <div class="search-input-box">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" placeholder="Rechercher médicaments, ordonnances, pharmacies...">
+        </div>
+    </div>
+</div>
+        <div class="stats-row">
+            <div class="card-item">
+                <i class="fas fa-user-injured"></i>
+                <div class="card-content"><h3>Patients</h3><p id="stat-patients">0</p></div>
+            </div>
+            <div class="card-item">
+                <i class="fas fa-truck-loading"></i>
+                <div class="card-content"><h3>Fournisseurs</h3><p id="stat-suppliers">0</p></div>
+            </div>
+            <div class="card-item">
+                <i class="fas fa-clinic-medical"></i>
+                <div class="card-content"><h3>Pharmacies</h3><p id="stat-pharmacies">0</p></div>
+            </div>
+            <div class="card-item">
+                <i class="fas fa-pills"></i>
+                <div class="card-content"><h3>Médicaments</h3><p id="stat-meds">0</p></div>
+            </div>
+        </div>
+
+        <div class="separate-card">
+    <h2 class="section-title"><i class="fas fa-chart-line"></i> Évolution des Ventes</h2>
+    <canvas id="salesChart" style="max-height: 250px;"></canvas>
+</div>
+
+<div class="separate-card">
+    <h2 class="section-title"><i class="fas fa-cart-plus"></i> Nouvelle Vente Rapide</h2>
+    <div style="display: flex; gap: 10px;">
+        <input type="text" id="order-name" placeholder="Nom du médicament" style="flex: 2; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+        <input type="number" id="order-qty" placeholder="Qté" style="flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+        <button onclick="makeOrder()" style="flex: 1; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold;">
+            Enregistrer la vente
+        </button>
+    </div>
+</div>
+
+<div class="separate-card">
+    <h2 class="section-title"><i class="fas fa-exclamation-triangle" style="color: #e74c3c;"></i> Alertes Stock Faible</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Produit</th>
+                <th>Stock Actuel</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="low-stock-table">
+            </tbody>
+    </table>
+</div>         
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

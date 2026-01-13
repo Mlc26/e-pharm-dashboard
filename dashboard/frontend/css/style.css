@@ -1,0 +1,209 @@
+/* --- CONFIGURATION GÉNÉRALE --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f1f5f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    padding-bottom: 60px;
+}
+
+
+/* On utilise une icône médicale rouge pour le logo */
+.logo-epharm i { color: #e74c3c; font-size: 1.4rem; }
+.logo-epharm span { font-weight: 800; color: #2c3e50; font-size: 1rem; letter-spacing: 1px; }
+
+.search-input-box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.search-input-box input {
+    border: none;
+    width: 100%;
+    outline: none;
+    font-size: 0.95rem;
+    color: #4a5568;
+    background: transparent;
+}
+
+.search-icon { color: #a0aec0; font-size: 1.1rem; margin-right: 10px; }
+
+.dashboard-container {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* --- LES 4 CARTES DU HAUT (KPI) --- */
+.stats-row {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.card-item {
+    background: white;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card-item i {
+    font-size: 1.8rem;
+    color: #3498db;
+    margin-right: 15px;
+}
+
+.card-content h3 {
+    margin: 0;
+    font-size: 0.75rem;
+    color: #64748b;
+    text-transform: uppercase;
+}
+
+.card-content p {
+    margin: 0;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+/* --- BLOCS DE CONTENU (Graphique, Vente, Stock) --- */
+.separate-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border: 1px solid #e2e8f0;
+    width: 100%;
+}
+
+.section-title {
+    font-size: 1.1rem;
+    color: #334155;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+}
+
+/* --- TABLEAUX --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    padding: 12px;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #475569;
+}
+
+/* --- FORMULAIRES --- */
+input[type="text"], input[type="number"] {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px;
+    outline: none;
+}
+
+button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
+/* --- CORRECTIF INTEGRATION --- */
+
+.header-integration {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0 20px 0; /* Ajoute de l'espace en bas de la barre */
+}
+
+.search-wrapper {
+    background: #ffffff;
+    width: 100%; /* Elle prend toute la largeur du container */
+    max-width: 900px; /* Mais ne dépasse pas 900px pour rester élégante */
+    height: 60px; /* Hauteur fixe pour faire propre */
+    padding: 0 25px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); /* Ombre plus pro */
+    border: 1px solid #edf2f7;
+}
+
+.logo-epharm {
+    display: flex;
+    align-items: center;
+    padding-right: 25px; /* Un peu plus d'espace à droite du texte */
+    border-right: 2px solid #edf2f7;
+    height: 30px;
+}
+
+.logo-epharm span {
+    font-weight: 900; /* Texte bien gras */
+    color: #2c3e50;
+    font-size: 1.2rem; /* Légèrement plus grand pour compenser l'absence de logo */
+    letter-spacing: 1.5px; /* Un peu d'espace entre les lettres pour le style */
+}
+
+/* On s'assure que la loupe de recherche reste grise et discrète */
+.search-icon {
+    color: #a0aec0;
+    margin-right: 15px;
+}
+.search-input-box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.search-input-box input {
+    border: none !important; /* Enlève les bordures par défaut */
+    outline: none !important;
+    width: 100%;
+    font-size: 1rem;
+    color: #4a5568;
+}
